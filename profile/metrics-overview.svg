@@ -6,12 +6,12 @@
 <rect x=".5" y=".5" width="1279" height="469" rx="21.5" fill="none" stroke="#29475C"/>
 <text x="34" y="37" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2.5">GITHUB · PAINEL DE SINAIS PÚBLICOS</text>
 <text x="34" y="63" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="800">Projetos, linguagens e atividade recente</text>
-<text x="1246" y="37" text-anchor="end" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="10">ATUALIZADO EM 03/12/2026 · 12:50 UTC</text>
+<text x="1246" y="37" text-anchor="end" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="10">ATUALIZADO EM 04/12/2026 · 19:24 UTC</text>
 <text x="1246" y="63" text-anchor="end" fill="#9FB6C6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Fonte: API pública do GitHub</text>
 <rect x="34" y="83" width="294" height="88" rx="13" fill="#102337" stroke="#29475C"/>
 <rect x="50" y="100" width="4" height="48" rx="2" fill="#2DD4BF"/>
 <text x="66" y="108" fill="#9FB6C6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1">REPOSITÓRIOS PRÓPRIOS</text>
-<text x="66" y="145" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="30" font-weight="800">82</text>
+<text x="66" y="145" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="30" font-weight="800">83</text>
 <rect x="340" y="83" width="294" height="88" rx="13" fill="#102337" stroke="#29475C"/>
 <rect x="356" y="100" width="4" height="48" rx="2" fill="#67E8F9"/>
 <text x="372" y="108" fill="#9FB6C6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1">ESTRELAS RECEBIDAS</text>
@@ -23,7 +23,7 @@
 <rect x="952" y="83" width="294" height="88" rx="13" fill="#102337" stroke="#29475C"/>
 <rect x="968" y="100" width="4" height="48" rx="2" fill="#A78BFA"/>
 <text x="984" y="108" fill="#9FB6C6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1">LINGUAGENS DETECTADAS</text>
-<text x="984" y="145" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="30" font-weight="800">15</text>
+<text x="984" y="145" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="30" font-weight="800">16</text>
 <rect x="34" y="190" width="742" height="224" rx="14" fill="#102337" stroke="#29475C"/>
 <text x="56" y="218" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="800">Eventos públicos · últimas 12 semanas</text>
 <text x="56" y="237" fill="#9FB6C6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5">Volume de eventos recentes retornados pelo feed público</text>
@@ -40,9 +40,8 @@
 <text x="317.3" y="385" text-anchor="middle" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="9">12/10</text>
 <rect x="362.6" y="366.0" width="25" height="2" rx="4" fill="url(#line)" opacity="0.20"/>
 <text x="375.1" y="385" text-anchor="middle" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="9">19/10</text>
-<rect x="420.4" y="361.0" width="25" height="7" rx="4" fill="url(#line)" opacity="0.58"/>
+<rect x="420.4" y="366.0" width="25" height="2" rx="4" fill="url(#line)" opacity="0.20"/>
 <text x="432.9" y="385" text-anchor="middle" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="9">26/10</text>
-<text x="432.9" y="355.0" text-anchor="middle" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">2</text>
 <rect x="478.3" y="315.0" width="25" height="53" rx="4" fill="url(#line)" opacity="0.77"/>
 <text x="490.8" y="385" text-anchor="middle" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="9">02/11</text>
 <text x="490.8" y="309.0" text-anchor="middle" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">14</text>
@@ -64,24 +63,24 @@
 <text x="820" y="237" fill="#9FB6C6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5">Por volume de bytes detectado nos repositórios próprios</text>
 <text x="820" y="265" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">HTML</text>
 <rect x="930" y="256" width="190" height="9" rx="4.5" fill="#14273A"/>
-<rect x="930" y="256" width="140.83" height="9" rx="4.5" fill="#67E8F9"/>
-<text x="1220" y="265" text-anchor="end" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="10">74.1%</text>
+<rect x="930" y="256" width="138.42" height="9" rx="4.5" fill="#67E8F9"/>
+<text x="1220" y="265" text-anchor="end" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="10">72.9%</text>
 <text x="820" y="292" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Jupyter Notebook</text>
 <rect x="930" y="283" width="190" height="9" rx="4.5" fill="#14273A"/>
-<rect x="930" y="283" width="30.01" height="9" rx="4.5" fill="#2DD4BF"/>
-<text x="1220" y="292" text-anchor="end" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="10">15.8%</text>
+<rect x="930" y="283" width="29.47" height="9" rx="4.5" fill="#2DD4BF"/>
+<text x="1220" y="292" text-anchor="end" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="10">15.5%</text>
 <text x="820" y="319" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">TypeScript</text>
 <rect x="930" y="310" width="190" height="9" rx="4.5" fill="#14273A"/>
-<rect x="930" y="310" width="11.64" height="9" rx="4.5" fill="#7CB7FF"/>
-<text x="1220" y="319" text-anchor="end" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="10">6.1%</text>
+<rect x="930" y="310" width="12.28" height="9" rx="4.5" fill="#7CB7FF"/>
+<text x="1220" y="319" text-anchor="end" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="10">6.5%</text>
 <text x="820" y="346" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">JavaScript</text>
 <rect x="930" y="337" width="190" height="9" rx="4.5" fill="#14273A"/>
-<rect x="930" y="337" width="4.95" height="9" rx="4.5" fill="#A78BFA"/>
+<rect x="930" y="337" width="4.86" height="9" rx="4.5" fill="#A78BFA"/>
 <text x="1220" y="346" text-anchor="end" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="10">2.6%</text>
 <text x="820" y="373" fill="#F2F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Python</text>
 <rect x="930" y="364" width="190" height="9" rx="4.5" fill="#14273A"/>
-<rect x="930" y="364" width="1.31" height="9" rx="4.5" fill="#F4B860"/>
-<text x="1220" y="373" text-anchor="end" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="10">0.7%</text>
+<rect x="930" y="364" width="3.60" height="9" rx="4.5" fill="#F4B860"/>
+<text x="1220" y="373" text-anchor="end" fill="#9FB6C6" font-family="ui-monospace,Consolas,monospace" font-size="10">1.9%</text>
 <path d="M34 435H1246" stroke="#29475C"/>
 <text x="34" y="453" fill="#9FB6C6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">Indicadores de atividade pública; não representam proficiência, certificações ou impacto dos projetos.</text>
 <text x="1246" y="453" text-anchor="end" fill="#67E8F9" font-family="ui-monospace,Consolas,monospace" font-size="10">GERADO AUTOMATICAMENTE · GITHUB ACTIONS</text>
